@@ -17,6 +17,9 @@ export default function Experience() {
               )}
               <h3 className="text-[clamp(24px,3vw,32px)] font-extrabold leading-tight">{j.company}</h3>
               <p className="mt-2 text-[15px] opacity-80">{j.period}<br />{j.location}</p>
+              <div className="mt-5 flex flex-wrap gap-1.5">
+                {j.stack.map((t) => <span key={t} className="rounded-full border border-current/25 px-2.5 py-1 text-xs font-semibold">{t}</span>)}
+              </div>
             </div>
             <div>
               <p className="mb-4 inline-block rounded-full bg-[var(--bg)] px-4 py-1.5 text-[15px] font-bold text-[var(--fg)]">{j.role}</p>

@@ -47,6 +47,7 @@ export const experience = [
     role: "Quality Analyst Engineer I",
     period: "Oct 2024 – Present",
     location: "Pune, India",
+    stack: ["Playwright", "TypeScript", "Jenkins", "Bitbucket Pipelines", "Allure", "MCP", "Postman", "SQL", "JIRA"],
     points: [
       "Owned end-to-end testing for a US-based E-commerce client across every STLC phase: requirement analysis, test planning, test design, automation framework design, execution and reporting.",
       "Built a scalable Playwright + TypeScript automation framework using Page Object Model, reusable components and data-driven tests for UI and API regression suites.",
@@ -64,6 +65,7 @@ export const experience = [
     role: "QA Intern",
     period: "Apr 2024 – May 2024",
     location: "Bangalore, India",
+    stack: ["Manual testing", "Regression", "Smoke", "JIRA"],
     points: [
       "Executed manual functional and regression test cases for enterprise web applications and ran smoke tests for release sanity.",
       "Reported and tracked defects through the Bug Life Cycle in JIRA and retested fixes with developers.",

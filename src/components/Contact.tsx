@@ -3,7 +3,8 @@ import CopyEmail from "./CopyEmail";
 import { MA, MDiv, MH2, MP } from "./Motion";
 import { fadeUp } from "@/lib/motion";
 import { LinkedinIcon as Linkedin, GithubIcon as Github } from "./BrandIcons";
-import { profile } from "@/data/resume";
+import { nav, profile } from "@/data/resume";
+import { ArrowUp } from "lucide-react";
 
 const links = [
   { label: "Email", value: profile.email, href: `mailto:${profile.email}`, Icon: Mail },
@@ -39,9 +40,27 @@ export default function Contact() {
         </div>
       </section>
       <footer className="border-t border-white/10 bg-ink text-sm text-white/60">
-        <div className="mx-auto flex max-w-[1240px] flex-wrap justify-between gap-3 px-4 py-6 sm:px-8">
-          <span>© {new Date().getFullYear()} {profile.name} · {profile.location}</span>
-          <span className="flex gap-4"><a className="hover:text-white" href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a><a className="hover:text-white" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+        <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-10 sm:px-8 md:grid-cols-[1fr_auto] md:items-center">
+          <div className="flex items-center gap-3">
+            <span className="grid h-10 w-10 place-items-center rounded-full bg-em font-extrabold text-white">{profile.initials}</span>
+            <div>
+              <p className="font-bold text-white">{profile.name}</p>
+              <p>{profile.role}</p>
+            </div>
+          </div>
+          <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2">
+            {nav.map((n) => <a key={n.href} href={n.href} className="transition-colors hover:text-white">{n.label}</a>)}
+          </nav>
+        </div>
+        <div className="border-t border-white/10">
+          <div className="mx-auto flex max-w-[1240px] flex-wrap items-center justify-between gap-3 px-4 py-5 sm:px-8">
+            <span>© {new Date().getFullYear()} {profile.name} · {profile.location}</span>
+            <span className="flex items-center gap-4">
+              <a className="hover:text-white" href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a className="hover:text-white" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="#top" className="inline-flex items-center gap-1 hover:text-white">Top <ArrowUp size={14} /></a>
+            </span>
+          </div>
         </div>
       </footer>
     </>

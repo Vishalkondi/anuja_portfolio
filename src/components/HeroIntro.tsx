@@ -19,11 +19,22 @@ export default function HeroIntro() {
       <h1 className="text-[clamp(48px,8vw,96px)] font-extrabold leading-[0.98] tracking-tight">
         <motion.span variants={item} className="mb-2 block text-[0.4em] font-medium tracking-normal text-[var(--muted)]">Hi, I&apos;m</motion.span>
         {/* Name rises in word by word */}
-        {profile.name.split(" ").map((w) => (
-          <span key={w} className="inline-block overflow-hidden pb-1 align-bottom">
-            <motion.span className="inline-block pr-[0.25em]" variants={{ hidden: { y: "110%" }, show: { y: 0, transition: { duration: 0.8, ease } } }}>{w}</motion.span>
-          </span>
-        ))}
+        {profile.name.split(" ").map((w, i, all) => {
+          const last = i === all.length - 1;
+          return (
+            <span key={w} className={`relative inline-block align-bottom ${last ? "" : "overflow-hidden"} pb-1`}>
+              <span className="inline-block overflow-hidden align-bottom">
+                <motion.span className={`inline-block pr-[0.25em] ${last ? "text-[var(--accent)]" : ""}`} variants={{ hidden: { y: "110%" }, show: { y: 0, transition: { duration: 0.8, ease } } }}>{w}</motion.span>
+              </span>
+              {last && (
+                <svg aria-hidden="true" viewBox="0 0 300 24" preserveAspectRatio="none" className="pointer-events-none absolute -bottom-1 left-0 h-[0.18em] w-[calc(100%-0.25em)] text-blush">
+                  <motion.path d="M4 16 C 60 4, 120 4, 170 12 S 260 22, 296 8" fill="none" stroke="currentColor" strokeWidth="8" strokeLinecap="round"
+                    initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ delay: 1, duration: 0.9, ease }} />
+                </svg>
+              )}
+            </span>
+          );
+        })}
       </h1>
       <motion.p variants={item} className="min-h-[1.5em] text-[clamp(20px,2.4vw,28px)] font-bold">I&apos;m a <RoleRotator roles={profile.roles} /></motion.p>
       <motion.p variants={item} className="max-w-[34em] text-[var(--muted)]">{profile.intro}</motion.p>
