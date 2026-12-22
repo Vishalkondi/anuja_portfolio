@@ -1,0 +1,47 @@
+import { Download, Mail, Phone } from "lucide-react";
+import CopyEmail from "./CopyEmail";
+import { MA, MDiv, MH2, MP } from "./Motion";
+import { fadeUp } from "@/lib/motion";
+import { LinkedinIcon as Linkedin, GithubIcon as Github } from "./BrandIcons";
+import { profile } from "@/data/resume";
+
+const links = [
+  { label: "Email", value: profile.email, href: `mailto:${profile.email}`, Icon: Mail },
+  { label: "Phone", value: profile.phone, href: `tel:${profile.phoneHref}`, Icon: Phone },
+  { label: "LinkedIn", value: "anuja-mushan", href: profile.linkedin, Icon: Linkedin },
+  { label: "GitHub", value: "AnujaMushan", href: profile.github, Icon: Github },
+];
+
+export default function Contact() {
+  return (
+    <>
+      <section id="contact" className="bg-ink py-24 text-white md:py-32">
+        <div className="mx-auto max-w-[1240px] px-4 text-center sm:px-8">
+          <MP {...fadeUp()} className="mb-4 font-bold text-[#3ddc9a]">Contact me</MP>
+          <MH2 {...fadeUp(1)} className="mx-auto max-w-[14ch] text-[clamp(40px,7vw,80px)] font-extrabold leading-[1.02] tracking-tight">Let&apos;s build something reliable</MH2>
+          <MP {...fadeUp(2)} className="mx-auto mt-6 max-w-[40em] text-white/70">Open to QA Engineer and SDET roles. If you need someone who catches the bug before your users do, let&apos;s talk.</MP>
+          <MDiv {...fadeUp(3)} className="mt-8 flex flex-wrap justify-center gap-3">
+            <a href={profile.resume} download className="inline-flex min-h-12 items-center gap-2 rounded-full bg-em px-7 font-bold text-white transition-transform hover:-translate-y-0.5"><Download size={18} /> Download resume</a>
+            <CopyEmail email={profile.email} />
+          </MDiv>
+          <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {links.map(({ label, value, href, Icon }, i) => (
+              <MA key={label} {...fadeUp(i)} whileHover={{ y: -6 }} whileTap={{ scale: 0.97 }} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer"
+                className="group flex flex-col items-center gap-2 rounded-3xl border border-white/10 bg-white/5 p-6 transition-colors hover:border-em hover:bg-em">
+                <Icon size={26} className="text-[#3ddc9a] transition-colors group-hover:text-white" />
+                <span className="font-bold">{label}</span>
+                <span className="break-all text-sm text-white/60 group-hover:text-white/90">{value}</span>
+              </MA>
+            ))}
+          </div>
+        </div>
+      </section>
+      <footer className="border-t border-white/10 bg-ink text-sm text-white/60">
+        <div className="mx-auto flex max-w-[1240px] flex-wrap justify-between gap-3 px-4 py-6 sm:px-8">
+          <span>© {new Date().getFullYear()} {profile.name} · {profile.location}</span>
+          <span className="flex gap-4"><a className="hover:text-white" href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a><a className="hover:text-white" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+        </div>
+      </footer>
+    </>
+  );
+}

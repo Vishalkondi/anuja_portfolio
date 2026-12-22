@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-em: #00a86b;
+  --color-em-deep: #007a4e;
+  --color-blush: #ffd6e0;
+  --color-night: #04140d;
+  --color-night-2: #0a2018;
+  --color-ink: #0a0a0a;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --fg: #0a0a0a;
+  --muted: #4a4f4c;
+  --card: #f5f8f6;
+  --line: #e4e8e6;
+  --accent: #007a4e;
+  --blush-bg: #ffd6e0;
+  --blush-fg: #0a0a0a;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #04140d;
+  --fg: #eef5f1;
+  --muted: #a9bdb2;
+  --card: #0a2018;
+  --line: #163326;
+  --accent: #3ddc9a;
+  --blush-bg: #3a1e27;
+  --blush-fg: #ffd6e0;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { background: var(--bg); color: var(--fg); overflow-x: clip; }
+::selection { background: var(--color-em); color: #fff; }
+
+
+/* Infinite tool marquee */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { animation: marquee 32s linear infinite; }
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Typewriter caret */
+@keyframes blink { 50% { opacity: 0; } }
+.caret { animation: blink 1s step-end infinite; }
