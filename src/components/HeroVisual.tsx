@@ -6,9 +6,9 @@ import { profile } from "@/data/resume";
 import { ease } from "@/lib/motion";
 
 const tests = [
-  "login › valid credentials",
+  "checkout › place order",
+  "cart › apply coupon code",
   "payments › link debit card",
-  "transfer › insufficient balance",
   "api › GET /transactions 200",
   "portal › data sync check",
 ];

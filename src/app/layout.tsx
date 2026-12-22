@@ -7,8 +7,8 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),
   title: `${profile.name} — QA Engineer & SDET`,
-  description: `${profile.name} — QA Engineer with 2+ years in web, mobile and API testing. Playwright, Selenium, Postman, CI/CD. Based in ${profile.location}.`,
-  keywords: ["QA Engineer", "SDET", "Test Automation", "Playwright", "Selenium", "API Testing", "Pune"],
+  description: `${profile.name} — QA Engineer & SDET with 2+ years in web, mobile and API testing. Playwright, Selenium, Postman, Jenkins, Bitbucket Pipelines, AI & MCP-assisted testing. Based in ${profile.location}.`,
+  keywords: ["QA Engineer", "SDET", "Test Automation", "Playwright", "Selenium", "API Testing", "CI/CD", "Jenkins", "MCP", "AI Testing", "Pune"],
   openGraph: {
     title: `${profile.name} — QA Engineer & SDET`,
     description: profile.intro,

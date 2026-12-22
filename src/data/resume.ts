@@ -7,7 +7,7 @@ export const profile = {
   role: "QA Engineer · Test Automation (SDET)",
   location: "Pune, India",
   intro:
-    "I test web and mobile apps end to end — from the requirement to the release — and automate the journeys that matter with Playwright, Selenium and Postman.",
+    "I test web, mobile and API applications across the full STLC — from requirement analysis to CI/CD-driven automation — using Playwright, Selenium, Postman and AI-assisted testing with MCP.",
   photo: "/anuja.jpg",
   email: "mushananuja2001@gmail.com",
   phone: "+91 74995 17887",
@@ -16,29 +16,29 @@ export const profile = {
   github: "https://github.com/AnujaMushan",
   siteUrl: "https://anuja-mushan-portfolio.vercel.app",
   resume: "/Anuja_Mushan_QA_Resume.pdf",
-  roles: ["QA Engineer", "SDET", "Playwright Automation", "API Tester"],
+  roles: ["QA Engineer", "SDET", "Playwright Automation", "API Tester", "AI-Assisted Tester"],
 };
 
 export const about = [
-  "I'm a Quality Engineer at Testrig Technologies in Pune with 2+ years of experience testing web and mobile applications across real estate, construction and FinTech products.",
-  "My focus is Shift-Left quality: I read requirements early, find the risks before code is written, and build automation with Playwright (TypeScript) and Selenium (Java) for the regression flows that run every release.",
-  "I enjoy the detective side of QA — investigating defects, separating app, integration, data and environment issues, and doing Root Cause Analysis with developers, product owners and DevOps in Agile teams.",
+  "I'm a Quality Engineer at Testrig Technologies in Pune with 2+ years of experience in manual and automation testing of web, mobile and API applications across E-commerce, FinTech, Real Estate and Construction domains.",
+  "I own testing end to end — requirement analysis, test planning, test design, automation framework development, CI/CD integration and reporting. I build Playwright (TypeScript) frameworks with Page Object Model and data-driven tests, and wire them into Jenkins and Bitbucket Pipelines so regression runs on every build.",
+  "I use AI-assisted testing and multiple purpose-built MCP (Model Context Protocol) servers to speed up scenario generation, scripting and failure analysis — and track quality with Allure, Grafana and ReportPortal.",
 ];
 
 export const stats = [
   { value: 2, suffix: "+", decimals: 0, label: "years in QA" },
-  { value: 3, suffix: "", decimals: 0, label: "product domains tested" },
+  { value: 4, suffix: "", decimals: 0, label: "product domains tested" },
   { value: 9.71, suffix: "", decimals: 2, label: "B.Tech CGPA" },
   { value: 10, prefix: "Top ", suffix: "", decimals: 0, label: "national hardware hackathon" },
 ];
 
 export const process = [
-  { step: "Analyse", text: "Read requirements and acceptance criteria early to spot quality risks before code is written." },
-  { step: "Design", text: "Write positive, negative, boundary and alternate-flow scenarios with the test data they need." },
-  { step: "Automate", text: "Turn repeatable regression journeys into Playwright and Selenium tests with page objects." },
-  { step: "Execute", text: "Run smoke, sanity, regression and exploratory passes across web, Android and iOS." },
-  { step: "Investigate", text: "Separate app, integration, data and environment issues and support Root Cause Analysis." },
-  { step: "Report", text: "Log reproducible defects with logs and evidence in JIRA, then retest after every fix." },
+  { step: "Analyse", text: "Read requirements and acceptance criteria early to spot quality risks and plan the test approach." },
+  { step: "Design", text: "Write positive, negative, boundary and end-to-end scenarios with the test data they need." },
+  { step: "Automate", text: "Build Playwright + TypeScript suites with Page Object Model, reusable components and data-driven tests." },
+  { step: "Integrate", text: "Run regression on every build and pull request through Jenkins and Bitbucket Pipelines." },
+  { step: "Investigate", text: "Use AI and MCP-assisted failure analysis plus RCA to separate app, integration, data and environment issues." },
+  { step: "Report", text: "Publish Allure reports, track pass rate and flaky tests in Grafana/ReportPortal, and log defects in JIRA." },
 ];
 
 export const experience = [
@@ -48,51 +48,55 @@ export const experience = [
     period: "Oct 2024 – Present",
     location: "Pune, India",
     points: [
-      "Tested web and mobile apps across Real Estate (Virtuance), Construction (Operanse) and FinTech (Spentra), covering UI, API and integration layers.",
-      "Automated end-to-end and regression workflows with Playwright + TypeScript using reusable page objects, locators and assertions.",
-      "Validated REST APIs in Postman — payloads, status codes, authentication, error handling and service-to-portal integrations.",
-      "Applied Shift-Left and risk-based testing in Agile sprints to prioritise high-impact flows for release readiness.",
-      "Verified data consistency with SQL across apps, backend databases and admin portals; tracked defects and RCA in JIRA.",
-      "Used AI-assisted tools for scenario generation, test-case review and script drafting, with manual review of every output.",
+      "Owned end-to-end testing for a US-based E-commerce client across every STLC phase: requirement analysis, test planning, test design, automation framework design, execution and reporting.",
+      "Built a scalable Playwright + TypeScript automation framework using Page Object Model, reusable components and data-driven tests for UI and API regression suites.",
+      "Integrated automation into CI/CD with Jenkins and Bitbucket Pipelines, running regression on every build and pull request.",
+      "Hosted centralised test reports with Allure Docker Service, giving the team historical run trends and quick failure triage.",
+      "Integrated multiple MCP servers, each scoped to a separate testing problem, to speed up scenario generation, scripting, debugging and failure analysis with AI.",
+      "Explored Grafana and ReportPortal to track quality metrics: pass/fail rate, flaky tests, execution time and defect trends.",
+      "Performed functional, smoke, sanity, regression, integration, system and exploratory testing on web, Android and iOS using risk-based prioritisation.",
+      "Validated FinTech payment workflows, tested REST APIs in Postman and verified data with SQL across apps, backend and admin portals.",
+      "Logged defects in JIRA and ran Root Cause Analysis with developers in Agile/Scrum sprints.",
     ],
   },
   {
     company: "The Dataflow Group",
     role: "QA Intern",
     period: "Apr 2024 – May 2024",
-    location: "Bangalore",
+    location: "Bangalore, India",
     points: [
-      "Executed manual functional and regression test cases for enterprise web applications.",
-      "Reported and tracked defects through the full Bug Life Cycle in JIRA.",
-      "Reproduced issues with developers, retested fixes and ran smoke tests for release sanity.",
+      "Executed manual functional and regression test cases for enterprise web applications and ran smoke tests for release sanity.",
+      "Reported and tracked defects through the Bug Life Cycle in JIRA and retested fixes with developers.",
     ],
   },
 ];
 
 export const skills: { title: string; items: string[] }[] = [
-  { title: "Test automation", items: ["Playwright (TS/JS)", "Selenium WebDriver (Java)", "Cucumber / BDD", "Page Object Model", "TestNG", "JUnit", "Mocha", "Chai"] },
-  { title: "API & integration", items: ["REST API testing", "Postman", "Request/response validation", "Auth testing", "API automation (basic)"] },
-  { title: "Quality engineering", items: ["Shift-Left testing", "Risk-based testing", "Regression optimisation", "Root Cause Analysis", "Test data management", "E2E journey testing"] },
-  { title: "Manual testing", items: ["Functional", "Smoke", "Sanity", "Regression", "Integration", "System", "Exploratory", "UI"] },
-  { title: "CI/CD & tools", items: ["GitHub Actions", "Jenkins", "GitLab CI", "Git / GitHub", "JIRA", "LambdaTest", "Allure reports"] },
-  { title: "Languages & data", items: ["Java", "TypeScript", "JavaScript", "SQL", "HTML / CSS", "MySQL", "MongoDB"] },
+  { title: "Automation testing", items: ["Playwright (TS/JS)", "Selenium WebDriver (Java)", "Cucumber / BDD", "Page Object Model", "Data-Driven Testing", "TestNG"] },
+  { title: "AI & MCP", items: ["MCP servers", "AI-assisted test design", "Script generation", "AI failure analysis"] },
+  { title: "Manual testing", items: ["Functional", "Regression", "Smoke", "Sanity", "Integration", "System", "Exploratory", "Black Box", "End-to-End", "Test planning"] },
+  { title: "API & database", items: ["REST API testing", "Postman", "SQL", "MySQL", "MongoDB (basic)"] },
+  { title: "CI/CD & DevOps", items: ["Jenkins", "Bitbucket Pipelines", "GitHub Actions", "Docker", "Git", "Bitbucket", "GitHub"] },
+  { title: "Reporting & observability", items: ["Allure Reports", "Allure Docker Service", "Playwright HTML Reports", "ReportPortal", "Grafana"] },
+  { title: "Languages", items: ["TypeScript", "JavaScript", "Java", "SQL"] },
+  { title: "Tools & process", items: ["JIRA", "LambdaTest", "Agile / Scrum", "STLC", "SDLC", "Bug Life Cycle", "Risk-Based Testing", "Root Cause Analysis"] },
 ];
 
-export const toolbelt = ["Playwright", "Selenium", "Postman", "Cucumber", "TestNG", "GitHub Actions", "Jenkins", "JIRA", "LambdaTest", "Allure", "TypeScript", "Java", "SQL", "MySQL"];
+export const toolbelt = ["Playwright", "Selenium", "Postman", "Jenkins", "Bitbucket Pipelines", "MCP", "Allure", "Grafana", "ReportPortal", "Docker", "Cucumber", "TestNG", "JIRA", "LambdaTest", "TypeScript", "Java", "SQL"];
 
 export const projects = [
-  { title: "Spentra — FinTech payments", tag: "FinTech", description: "Tested end-to-end payment journeys: employee registration, login, bank and debit card linking, money transfers, transaction history and data sync between app and admin portal.", tech: ["Manual", "Postman", "SQL", "Mobile"] },
-  { title: "Virtuance — Real estate platform", tag: "Real estate", description: "Validated business workflows and configurations across web and mobile, with regression and exploratory coverage on high-impact customer flows.", tech: ["Web", "Mobile", "Regression", "JIRA"] },
-  { title: "Operanse — Construction management", tag: "Construction", description: "Tested configuration changes, notifications and integrations between the app and admin portals, with SQL checks on backend data.", tech: ["Integration", "SQL", "Agile"] },
-  { title: "Playwright E2E automation suite", tag: "Automation", description: "Maintainable end-to-end and regression tests in TypeScript using page objects, reusable components and HTML/Allure reports, run in CI.", tech: ["Playwright", "TypeScript", "POM", "GitHub Actions"] },
-  { title: "REST API test collection", tag: "API testing", description: "Postman collections validating payloads, status codes, auth and error handling for service-to-portal integration scenarios.", tech: ["Postman", "REST", "API"] },
-  { title: "Smart home automation prototype", tag: "Hackathon", description: "Hardware hackathon build at WIT Solapur that ranked among the top 10 teams nationally.", tech: ["Hardware", "IoT", "Prototype"] },
+  { title: "US E-commerce platform — end-to-end QA", tag: "E-commerce", description: "Owned testing across the full STLC for a US-based E-commerce client: requirement analysis, test planning and design, automation framework, CI/CD execution and reporting for web and mobile.", tech: ["Playwright", "TypeScript", "Jenkins", "Bitbucket Pipelines", "Allure"] },
+  { title: "Playwright automation framework", tag: "Automation", description: "Scalable Playwright + TypeScript framework with Page Object Model, reusable components and data-driven tests covering UI and API regression suites.", tech: ["Playwright", "TypeScript", "POM", "Data-driven"] },
+  { title: "AI-assisted testing with MCP", tag: "AI & MCP", description: "Multiple MCP servers, each scoped to one testing problem, to speed up scenario generation, script development, debugging and failure analysis.", tech: ["MCP", "AI", "Failure analysis"] },
+  { title: "CI/CD reporting & quality metrics", tag: "Observability", description: "Regression on every build and PR, centralised Allure Docker reports with run history, and Grafana / ReportPortal dashboards for pass rate, flaky tests and execution time.", tech: ["Jenkins", "Allure Docker", "Grafana", "ReportPortal"] },
+  { title: "Spentra — FinTech payments", tag: "FinTech", description: "Validated payment journeys — registration, bank and card linking, money transfers and transaction history — with REST API checks in Postman and SQL data validation across app, backend and admin portal.", tech: ["Postman", "REST", "SQL", "Mobile"] },
+  { title: "Real estate & construction apps", tag: "Web & mobile", description: "Functional, regression and exploratory testing of business workflows, configurations and integrations on web, Android and iOS, using risk-based prioritisation.", tech: ["Manual", "Regression", "JIRA", "Agile"] },
 ];
 
 export const education = {
   degree: "B.Tech — Electronics & Telecommunication",
   school: "Walchand Institute of Technology, Solapur",
-  period: "2019 – 2023",
+  period: "Aug 2019 – May 2023",
   cgpa: "9.71",
 };
 
