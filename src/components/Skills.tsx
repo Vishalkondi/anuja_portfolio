@@ -5,13 +5,13 @@ import { fadeUp, lift } from "@/lib/motion";
 
 export default function Skills() {
   return (
-    <Section id="skills" title="Skills">
+    <Section id="skills" index="04" eyebrow="Skills" title="My testing toolkit" lead="From manual exploratory passes to CI-driven automation suites.">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((s, i) => {
           const hi = i === 0;
           return (
             <MDiv key={s.title} {...fadeUp(i % 3)} {...lift}
-              className={`rounded-3xl border p-7 ${hi ? "border-em bg-em text-white" : "border-[var(--line)] bg-[var(--card)]"}`}>
+              className={`elevate rounded-3xl border p-7 ${hi ? "border-em bg-em text-white" : "border-[var(--line)] bg-[var(--card)]"}`}>
               <h3 className="mb-4 text-xl font-bold">{s.title}</h3>
               <MDiv className="flex flex-wrap gap-2" initial="hidden" whileInView="show" viewport={{ once: true }}
                 variants={{ show: { transition: { staggerChildren: 0.04, delayChildren: 0.2 } } }}>

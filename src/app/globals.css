@@ -20,6 +20,8 @@
   --accent: #007a4e;
   --blush-bg: #ffd6e0;
   --blush-fg: #0a0a0a;
+  --dot: rgba(10, 10, 10, 0.07);
+  --shadow: 0 1px 2px rgba(4, 20, 13, 0.04), 0 12px 32px -12px rgba(4, 20, 13, 0.14);
 }
 html[data-theme="dark"] {
   color-scheme: dark;
@@ -31,17 +33,33 @@ html[data-theme="dark"] {
   --accent: #3ddc9a;
   --blush-bg: #3a1e27;
   --blush-fg: #ffd6e0;
+  --dot: rgba(238, 245, 241, 0.06);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 16px 40px -16px rgba(0, 0, 0, 0.6);
 }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-body { background: var(--bg); color: var(--fg); overflow-x: clip; }
+body { background: var(--bg); color: var(--fg); overflow-x: clip; transition: background-color .3s, color .3s; }
 ::selection { background: var(--color-em); color: #fff; }
 
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
 
-/* Infinite tool marquee */
+/* Clear keyboard focus everywhere */
+:focus-visible { outline: 3px solid var(--color-em); outline-offset: 3px; border-radius: 12px; }
+
+/* Soft dotted backdrop */
+.dots {
+  background-image: radial-gradient(var(--dot) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* Elevation that adapts to the theme */
+.elevate { box-shadow: var(--shadow); }
+
+/* Infinite tool marquee with faded edges, pauses on hover */
 @keyframes marquee { to { transform: translateX(-50%); } }
 .marquee { animation: marquee 32s linear infinite; }
-
-
+.marquee-wrap { mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.marquee-wrap:hover .marquee { animation-play-state: paused; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -51,3 +69,10 @@ body { background: var(--bg); color: var(--fg); overflow-x: clip; }
 /* Typewriter caret */
 @keyframes blink { 50% { opacity: 0; } }
 .caret { animation: blink 1s step-end infinite; }
+
+/* Dots on dark surfaces */
+.dots-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+  mask-image: linear-gradient(to bottom, #000, transparent 75%);
+}

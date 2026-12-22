@@ -5,7 +5,7 @@ import { fadeUp } from "@/lib/motion";
 
 export default function Experience() {
   return (
-    <Section id="experience" title="Work experience" className="bg-[var(--blush-bg)] text-[var(--blush-fg)]">
+    <Section id="experience" index="02" eyebrow="Experience" title="Where I've shipped quality" className="bg-[var(--blush-bg)] text-[var(--blush-fg)]">
       <ol>
         {experience.map((j) => (
           <MLi key={j.company} {...fadeUp()} className="grid gap-4 border-t-2 border-current py-10 md:grid-cols-[280px_1fr] md:gap-14">

@@ -11,7 +11,7 @@ export default function Hero() {
       </div>
 
       {/* Tool marquee */}
-      <div className="overflow-hidden border-y border-[var(--line)] py-5" aria-label="Tools I use">
+      <div className="marquee-wrap overflow-hidden border-y border-[var(--line)] py-5" aria-label="Tools I use">
         <div className="marquee flex w-max gap-10 text-lg font-bold text-[var(--muted)]">
           {[...toolbelt, ...toolbelt].map((t, i) => (
             <span key={i} className="flex items-center gap-10 whitespace-nowrap" aria-hidden={i >= toolbelt.length}>

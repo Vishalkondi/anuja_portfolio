@@ -8,9 +8,9 @@ const icons = [Trophy, Award, Languages];
 
 export default function Education() {
   return (
-    <Section id="education" title="Education">
+    <Section id="education" index="03" eyebrow="Education" title="Education &amp; achievements">
       <div className="grid gap-4 md:grid-cols-2">
-        <MDiv {...fadeUp()} className="flex flex-col justify-between gap-8 rounded-3xl bg-ink p-8 text-white md:row-span-3">
+        <MDiv {...fadeUp()} className="relative flex flex-col justify-between gap-8 overflow-hidden rounded-3xl bg-ink p-8 text-white md:row-span-3">
           <GraduationCap size={40} className="text-[#3ddc9a]" />
           <div>
             <p className="text-sm text-white/60">{education.period}</p>
@@ -22,7 +22,7 @@ export default function Education() {
         {achievements.map((a, i) => {
           const Icon = icons[i];
           return (
-            <MDiv key={a.title} {...fadeUp(i + 1)} {...lift} className="flex gap-5 rounded-3xl border border-[var(--line)] bg-[var(--card)] p-6">
+            <MDiv key={a.title} {...fadeUp(i + 1)} {...lift} className="elevate flex gap-5 rounded-3xl border border-[var(--line)] bg-[var(--card)] p-6">
               <div className="grid h-12 w-12 flex-none place-items-center rounded-2xl bg-[var(--blush-bg)] text-[var(--blush-fg)]"><Icon size={22} /></div>
               <div><h3 className="text-lg font-bold">{a.title}</h3><p className="text-[15px] text-[var(--muted)]">{a.detail}</p></div>
             </MDiv>

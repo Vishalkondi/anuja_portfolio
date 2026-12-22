@@ -11,7 +11,7 @@ const item = { hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0, transiti
 export default function HeroIntro() {
   return (
     <motion.div variants={container} initial="hidden" animate="show"
-      className="flex flex-col justify-center gap-6 px-4 py-14 sm:px-8 md:py-20 lg:pl-[max(2rem,calc((100vw-1240px)/2+2rem))]">
+      className="dots relative flex flex-col justify-center gap-6 px-4 py-14 sm:px-8 md:py-20 lg:pl-[max(2rem,calc((100vw-1240px)/2+2rem))]">
       <motion.span variants={item} className="inline-flex w-fit items-center gap-2 rounded-full border border-[var(--line)] px-4 py-1.5 text-sm font-medium">
         <span className="relative flex h-2.5 w-2.5"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-em opacity-60" /><span className="relative h-2.5 w-2.5 rounded-full bg-em" /></span>
         Open to QA &amp; SDET roles
@@ -30,7 +30,7 @@ export default function HeroIntro() {
       <motion.p variants={item} className="flex items-center gap-1.5 text-sm text-[var(--muted)]"><MapPin size={16} /> {profile.location}</motion.p>
       <motion.div variants={item} className="mt-2 flex flex-wrap gap-3">
         <motion.a href="#projects" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}
-          className="group inline-flex min-h-12 items-center gap-2 rounded-full bg-em px-7 font-bold text-white">
+          className="group inline-flex min-h-12 items-center gap-2 rounded-full bg-em px-7 font-bold text-white shadow-[0_10px_30px_-10px_rgba(0,168,107,.7)]">
           See my work <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
         </motion.a>
         <motion.a href={profile.resume} download whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}
