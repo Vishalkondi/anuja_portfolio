@@ -4,8 +4,8 @@ import { toolbelt } from "@/data/resume";
 
 export default function Hero() {
   return (
-    <section id="top" className="-mt-16 pt-16">
-      <div className="grid min-h-[calc(100svh-4rem)] md:grid-cols-[1.15fr_1fr]">
+    <section id="top" className="-mt-19 pt-19">
+      <div className="grid min-h-[calc(100svh-4.75rem)] md:grid-cols-[1.15fr_1fr]">
         <HeroIntro />
         <HeroVisual />
       </div>

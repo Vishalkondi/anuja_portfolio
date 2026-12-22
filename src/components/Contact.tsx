@@ -15,13 +15,15 @@ const links = [
 export default function Contact() {
   return (
     <>
-      <section id="contact" className="bg-ink py-24 text-white md:py-32">
-        <div className="mx-auto max-w-[1240px] px-4 text-center sm:px-8">
+      <section id="contact" className="relative overflow-hidden bg-ink py-24 text-white md:py-32">
+        <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-[520px] w-[900px] max-w-[140vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-em/35 blur-[120px]" />
+        <div aria-hidden="true" className="dots-light pointer-events-none absolute inset-0" />
+        <div className="relative mx-auto max-w-[1240px] px-4 text-center sm:px-8">
           <MP {...fadeUp()} className="mb-4 font-bold text-[#3ddc9a]">Contact me</MP>
           <MH2 {...fadeUp(1)} className="mx-auto max-w-[14ch] text-[clamp(40px,7vw,80px)] font-extrabold leading-[1.02] tracking-tight">Let&apos;s build something reliable</MH2>
           <MP {...fadeUp(2)} className="mx-auto mt-6 max-w-[40em] text-white/70">Open to QA Engineer and SDET roles. If you need someone who catches the bug before your users do, let&apos;s talk.</MP>
           <MDiv {...fadeUp(3)} className="mt-8 flex flex-wrap justify-center gap-3">
-            <a href={profile.resume} download className="inline-flex min-h-12 items-center gap-2 rounded-full bg-em px-7 font-bold text-white transition-transform hover:-translate-y-0.5"><Download size={18} /> Download resume</a>
+            <a href={profile.resume} download className="inline-flex min-h-12 items-center gap-2 rounded-full bg-em px-7 font-bold text-white shadow-[0_10px_30px_-10px_rgba(0,168,107,.8)] transition-transform hover:-translate-y-0.5"><Download size={18} /> Download resume</a>
             <CopyEmail email={profile.email} />
           </MDiv>
           <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

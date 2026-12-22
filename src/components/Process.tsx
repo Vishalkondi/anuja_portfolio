@@ -12,7 +12,7 @@ export default function Process() {
       <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {process.map((p, i) => (
           <MLi key={p.step} {...fadeUp(i % 3)} {...lift}
-            className="elevate group relative overflow-hidden rounded-3xl border border-[var(--line)] bg-[var(--bg)] p-7">
+            className="spot elevate group relative overflow-hidden rounded-3xl border border-[var(--line)] bg-[var(--bg)] p-7">
             <span className="absolute -right-3 -top-6 text-[120px] font-extrabold leading-none text-[var(--accent)] opacity-10 transition-opacity group-hover:opacity-25">{i + 1}</span>
             <MDiv initial={{ scale: 0, rotate: -90 }} whileInView={{ scale: 1, rotate: 0 }} viewport={{ once: true }}
               transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.2 + (i % 3) * 0.1 }}

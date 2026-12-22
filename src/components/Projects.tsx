@@ -5,7 +5,7 @@ import { fadeUp } from "@/lib/motion";
 
 export default function Projects() {
   return (
-    <Section id="projects" index="06" eyebrow="Work" title="Products I've tested" lead="Real-world apps across FinTech, real estate and construction, plus the automation behind them." className="bg-em text-white">
+    <Section id="projects" index="06" eyebrow="Work" title="Products I've tested" lead="Real-world apps across E-commerce, FinTech, real estate and construction, plus the automation, CI/CD and AI tooling behind them." className="bg-em text-white">
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((p, i) => {
           const featured = i === 0;
@@ -13,7 +13,7 @@ export default function Projects() {
             <MArticle key={p.title} {...fadeUp(i % 3)}
               whileHover={{ y: -8, boxShadow: "0 30px 60px -18px rgba(0,0,0,.45)" }}
               transition={{ type: "spring", stiffness: 260, damping: 22 }}
-              className={`group relative flex flex-col gap-4 overflow-hidden rounded-3xl p-7 shadow-[0_10px_40px_-12px_rgba(0,0,0,.35)] ${
+              className={`spot group relative flex flex-col gap-4 overflow-hidden rounded-3xl p-7 shadow-[0_10px_40px_-12px_rgba(0,0,0,.35)] ${
                 featured ? "bg-ink text-white md:col-span-2 lg:row-span-2 lg:p-10" : "bg-[var(--bg)] text-[var(--fg)]"
               }`}>
               <div className="flex items-center justify-between">

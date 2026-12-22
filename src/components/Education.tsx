@@ -22,7 +22,7 @@ export default function Education() {
         {achievements.map((a, i) => {
           const Icon = icons[i];
           return (
-            <MDiv key={a.title} {...fadeUp(i + 1)} {...lift} className="elevate flex gap-5 rounded-3xl border border-[var(--line)] bg-[var(--card)] p-6">
+            <MDiv key={a.title} {...fadeUp(i + 1)} {...lift} className="spot elevate flex gap-5 rounded-3xl border border-[var(--line)] bg-[var(--card)] p-6">
               <div className="grid h-12 w-12 flex-none place-items-center rounded-2xl bg-[var(--blush-bg)] text-[var(--blush-fg)]"><Icon size={22} /></div>
               <div><h3 className="text-lg font-bold">{a.title}</h3><p className="text-[15px] text-[var(--muted)]">{a.detail}</p></div>
             </MDiv>

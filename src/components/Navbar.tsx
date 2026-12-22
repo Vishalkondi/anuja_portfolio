@@ -30,8 +30,8 @@ export default function Navbar() {
 
   return (
     <motion.header animate={{ y: hidden ? "-100%" : 0 }} transition={{ duration: 0.3, ease: "easeOut" }}
-      className={`sticky top-0 z-50 transition-colors ${scrolled ? "border-b border-[var(--line)] bg-[var(--bg)]/85 backdrop-blur-xl" : "bg-transparent"}`}>
-      <div className="mx-auto flex h-16 max-w-[1240px] items-center justify-between px-4 sm:px-8">
+      className="sticky top-0 z-50 px-3 pt-3 sm:px-4">
+      <div className={`mx-auto flex h-16 max-w-[1240px] items-center justify-between rounded-full border pl-2.5 pr-2.5 transition-[background-color,border-color,box-shadow] duration-300 ${scrolled || open ? "elevate border-[var(--line)] bg-[var(--bg)]/80 backdrop-blur-xl" : "border-transparent"}`}>
         <motion.a href="#top" aria-label="Back to top" whileHover={{ rotate: -10, scale: 1.08 }} whileTap={{ scale: 0.92 }}
           className="grid h-11 w-11 place-items-center rounded-full bg-em font-extrabold text-white">
           {profile.initials}
@@ -70,12 +70,12 @@ export default function Navbar() {
         {open && (
           <motion.nav initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3, ease: [0.2, 0.7, 0.2, 1] }}
-            className="overflow-hidden border-t border-[var(--line)] bg-[var(--bg)] px-4 lg:hidden">
-            <motion.div initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.05, delayChildren: 0.05 } } }} className="pb-4">
+            className="elevate mx-auto mt-2 max-w-[1240px] overflow-hidden rounded-3xl border border-[var(--line)] bg-[var(--bg)] px-5 lg:hidden">
+            <motion.div initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.05, delayChildren: 0.05 } } }} className="pb-5 pt-1">
               {nav.map((n) => (
                 <motion.a key={n.href} href={n.href} onClick={() => setOpen(false)}
                   variants={{ hidden: { opacity: 0, x: -16 }, show: { opacity: 1, x: 0 } }}
-                  className="block border-b border-[var(--line)] py-4 text-lg font-bold">
+                  className="block border-b border-[var(--line)] py-3.5 text-lg font-bold">
                   {n.label}
                 </motion.a>
               ))}

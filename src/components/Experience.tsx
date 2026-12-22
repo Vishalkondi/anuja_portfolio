@@ -9,7 +9,7 @@ export default function Experience() {
       <ol>
         {experience.map((j) => (
           <MLi key={j.company} {...fadeUp()} className="grid gap-4 border-t-2 border-current py-10 md:grid-cols-[280px_1fr] md:gap-14">
-            <div>
+            <div className="self-start md:sticky md:top-28">
               {j.period.includes("Present") && (
                 <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-em px-3 py-1 text-xs font-bold text-white">
                   <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-white" />Current

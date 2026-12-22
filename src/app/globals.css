@@ -76,3 +76,8 @@ p, li { text-wrap: pretty; }
   background-size: 22px 22px;
   mask-image: linear-gradient(to bottom, #000, transparent 75%);
 }
+
+/* Cursor spotlight on cards (position set by <Spotlight />) */
+.spot:hover {
+  background-image: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--color-em) 13%, transparent), transparent 45%);
+}

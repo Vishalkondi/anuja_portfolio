@@ -8,11 +8,13 @@ import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import Process from "@/components/Process";
 import ScrollProgress from "@/components/ScrollProgress";
+import Spotlight from "@/components/Spotlight";
 
 export default function Home() {
   return (
     <>
       <ScrollProgress />
+      <Spotlight />
       <Navbar />
       <main>
         <Hero />
