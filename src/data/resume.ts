@@ -16,7 +16,7 @@ export const profile = {
   github: "https://github.com/AnujaMushan",
   siteUrl: "https://anuja-mushan-portfolio.vercel.app",
   resume: "/Anuja_Mushan_QA_Resume.pdf",
-  roles: ["QA Engineer", "SDET", "Playwright Automation", "API Tester", "AI-Assisted Tester"],
+  roles: ["QA Engineer", "SDET", "Playwright Automation Tester", "API Tester", "AI-Assisted Tester"],
 };
 
 export const about = [
