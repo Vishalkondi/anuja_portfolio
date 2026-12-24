@@ -13,7 +13,7 @@ export default function Process() {
         {process.map((p, i) => (
           <MLi key={p.step} {...fadeUp(i % 3)} {...lift}
             className="spot elevate group relative overflow-hidden rounded-3xl border border-[var(--line)] bg-[var(--bg)] p-7">
-            <span className="absolute -right-3 -top-6 text-[120px] font-extrabold leading-none text-[var(--accent)] opacity-10 transition-opacity group-hover:opacity-25">{i + 1}</span>
+            <span className="pointer-events-none absolute -bottom-10 -right-1 text-[100px] font-extrabold leading-none text-[var(--accent)] opacity-10 transition-opacity group-hover:opacity-25">{i + 1}</span>
             <MDiv initial={{ scale: 0, rotate: -90 }} whileInView={{ scale: 1, rotate: 0 }} viewport={{ once: true }}
               transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.2 + (i % 3) * 0.1 }}
               className="mb-5 grid h-11 w-11 place-items-center rounded-full bg-em font-extrabold text-white">{i + 1}</MDiv>

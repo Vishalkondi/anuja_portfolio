@@ -20,7 +20,7 @@ export default function Contact() {
         <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-[520px] w-[900px] max-w-[140vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-em/35 blur-[120px]" />
         <div aria-hidden="true" className="dots-light pointer-events-none absolute inset-0" />
         <div className="relative mx-auto max-w-[1240px] px-4 text-center sm:px-8">
-          <MP {...fadeUp()} className="mb-4 font-bold text-[#3ddc9a]">Contact me</MP>
+          <MP {...fadeUp()} className="mb-5 flex items-center justify-center gap-3 text-sm font-bold uppercase tracking-[0.14em] text-[#3ddc9a]"><span className="tabular-nums">07</span><span className="h-px w-10 bg-current" /><span>Contact</span></MP>
           <MH2 {...fadeUp(1)} className="mx-auto max-w-[14ch] text-[clamp(40px,7vw,80px)] font-extrabold leading-[1.02] tracking-tight">Let&apos;s build something reliable</MH2>
           <MP {...fadeUp(2)} className="mx-auto mt-6 max-w-[40em] text-white/70">Open to QA Engineer and SDET roles. If you need someone who catches the bug before your users do, let&apos;s talk.</MP>
           <MDiv {...fadeUp(3)} className="mt-8 flex flex-wrap justify-center gap-3">
