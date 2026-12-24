@@ -1,10 +1,18 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useLayoutEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
 
 export default function ThemeToggle() {
   const [dark, setDark] = useState<boolean | null>(null);
-  useEffect(() => setDark(document.documentElement.dataset.theme === "dark"), []);
+  // Re-apply the theme on mount: in dev, React's Strict Mode remount clears the attribute
+  // the inline script set on <html>. No-op in production.
+  useLayoutEffect(() => {
+    let t: string | null = null;
+    try { t = localStorage.getItem("theme"); } catch {}
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+    setDark(t === "dark");
+  }, []);
   const toggle = () => {
     const next = !dark;
     setDark(next);

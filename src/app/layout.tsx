@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/schibsted-grotesk";
 import { profile } from "@/data/resume";
 import Providers from "@/components/Providers";
+import InlineScript from "@/components/InlineScript";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -33,7 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <InlineScript html={themeScript} />
       </head>
       <body suppressHydrationWarning className="font-sans text-[17px] leading-relaxed antialiased"><Providers>{children}</Providers></body>
     </html>
